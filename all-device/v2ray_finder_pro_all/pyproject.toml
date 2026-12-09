@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "v2ray-finder-pro"
+version = "3.1.0"
+description = "Modular V2Ray server discovery, GeoIP tagging, local/Xray latency testing, uptime tracking, and Clash/Sing-box/HTML subscription server."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "v2ray-finder>=0.1.0",
+    "rich>=13.7.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+v2ray-finder-pro = "v2ray_finder_pro.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["v2ray_finder_pro*"]
