@@ -1,0 +1,9 @@
+{
+  "protocols": ["vless"],
+  "security": "reality",
+  "max_latency_ms": 350,
+  "probes": 3,
+  "workers": 60,
+  "limit": 40,
+  "formats": ["txt", "sub", "clash", "singbox", "html", "json"]
+}
